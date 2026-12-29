@@ -4,3 +4,10 @@
 
 # macOS 가 만드는 파일
 .DS_Store
+
+# 실행하는 생긱는 로그
+*.log
+
+# 비밀 정보가 담긴 설정 파일
+.env*
+!.env.example
